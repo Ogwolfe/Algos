@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-void insertion_sort(int *nums, int size){
+void insertion_sort(int *restrict nums, int size){
 
     if(size <= 1) return;
 
