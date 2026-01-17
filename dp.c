@@ -17,15 +17,8 @@ void insertion_sort(int *restrict nums, int size){
 }
 
 int main(void){
-    int vals[14] = {5, 7, 3, 5, 20, 6, 7, 8, 9, 1, 2, 3, 50, 48};
-    for(int i = 0; i < 14; i++){
-        printf("%d, ", vals[i]);
-    }
-    printf("\n");
-
-    insertion_sort(vals, 14);
-    for(int i = 0; i < 14; i++){
-        printf("%d, ", vals[i]);
+    for(int i = 0; i < 3; i++){
+        printf("%d ", i);
     }
 
     printf("\n");
