@@ -53,7 +53,12 @@ int customStackPop(CustomStack* obj) {
 }
 
 void customStackIncrement(CustomStack* obj, int k, int val) {
-    return;
+    int *tp = obj->stack;   //pointer to start of stack
+    int i = 0;
+    while(i < k && i <= obj->size - 1){
+        *(tp + i) += val;
+        i++;
+    }
 }
 
 void customStackFree(CustomStack* obj) {
@@ -75,7 +80,7 @@ int main(){
 
     x = customStackPop(myStack);
     printf("%d\n", x);
-    
+
     customStackFree(myStack);
 
     return 0;
